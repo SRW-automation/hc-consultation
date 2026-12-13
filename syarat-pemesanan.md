@@ -31,21 +31,21 @@ Jika data tidak lolos pemeriksaan format, invoice tidak terbit. Staf akan menghu
 3. Transfer sesuai petunjuk invoice dan balas email invoice dengan bukti transfer. Kami perlu menerima bukti pembayaran **dalam 48 jam sejak pemesanan dibuat**. Tenggat tertera pada invoice.
 4. Staf memeriksa dana yang masuk ke rekening kami. Setelah pembayaran terverifikasi, staf mengonfirmasi sesi dan mengirimkan tautan pertemuan.
 
-Setelah tenggat, staf dapat membatalkan pemesanan yang belum dibayar. Jika Anda terlambat membayar, hubungi kami sebelum melakukan transfer. Jika dana sudah terkirim, jangan membayar lagi. Kami akan memeriksa apakah jadwal masih tersedia dan menawarkan jadwal pengganti atau pengembalian dana bila slot sudah terisi.
+Setelah tenggat, staf dapat membatalkan pemesanan yang belum dibayar. Jika Anda terlambat membayar, hubungi kami sebelum melakukan transfer. Jika dana sudah terkirim, jangan membayar lagi. Pembayaran yang telah diterima tidak dapat dikembalikan; kami akan memeriksa apakah jadwal masih tersedia atau menawarkan jadwal pengganti bila slot sudah terisi.
 
 ## Perubahan jadwal dan pembatalan
 
-- **Tujuh hari atau lebih sebelum sesi.** Gunakan tautan di email Bookings untuk mengubah jadwal sesuai ketersediaan atau membatalkan. Perubahan jadwal tidak memperpanjang tenggat pembayaran. Jika sudah membayar, Anda dapat memindahkan pembayaran ke jadwal pengganti tanpa biaya atau meminta pengembalian penuh jika membatalkan.
-- **Kurang dari tujuh hari sebelum sesi.** Jika sudah membayar, hubungi inquiry@srwasia.com sebelum sesi dimulai untuk meminta satu kali penjadwalan ulang tanpa biaya. Jika kami tidak dapat menyediakan jadwal pengganti, kami menawarkan pengembalian penuh. Untuk permintaan lain, termasuk jika Anda melewatkan sesi, staf akan meninjau keadaan dan menyampaikan pilihan penyelesaian melalui email.
-- **Jika kami membatalkan atau tidak dapat memberikan layanan sesuai kesepakatan**, Anda dapat memilih jadwal pengganti tanpa biaya atau pengembalian penuh atas pembayaran yang kami terima.
+**Semua pembayaran yang telah diterima bersifat tidak dapat dikembalikan (non-refundable).**
 
-Jika Anda belum membayar, hubungi kami untuk membatalkan apabila tautan Bookings sudah tidak tersedia. Jika Anda sudah membayar, beri tahu kami melalui balasan email invoice agar staf dapat memperbarui tautan pertemuan atau memproses pengembalian dana. Pembatalan di Bookings tidak memindahkan dana secara otomatis.
+- **Tujuh hari atau lebih sebelum sesi.** Gunakan tautan di email Bookings untuk mengubah jadwal sesuai ketersediaan atau membatalkan. Perubahan jadwal tidak memperpanjang tenggat pembayaran. Jika sudah membayar, Anda dapat memindahkan pembayaran ke jadwal pengganti tanpa biaya; pembatalan tidak disertai pengembalian dana.
+- **Kurang dari tujuh hari sebelum sesi.** Jika sudah membayar, hubungi inquiry@srwasia.com sebelum sesi dimulai untuk meminta penjadwalan ulang sesuai ketersediaan konsultan. Pembatalan atau ketidakhadiran pada sesi tidak mendapatkan pengembalian dana.
+- **Jika kami perlu menjadwalkan ulang atau tidak dapat melaksanakan sesi pada waktu yang disepakati**, kami akan menawarkan jadwal pengganti tanpa biaya tambahan.
 
-## Pengembalian dana dan keluhan
+Jika Anda belum membayar, hubungi kami untuk membatalkan apabila tautan Bookings sudah tidak tersedia. Jika Anda sudah membayar, beri tahu kami melalui balasan email invoice agar staf dapat memperbarui tautan pertemuan atau membantu penjadwalan ulang.
 
-Cantumkan nomor invoice, jadwal, kendala, dan pilihan penyelesaian dalam email ke inquiry@srwasia.com. Jangan sertakan kata sandi, PIN, kode OTP, atau salinan kartu identitas. Kami menargetkan tanggapan awal dalam dua hari kerja.
+## Keluhan dan pertanyaan
 
-Staf memeriksa pembayaran dan mengonfirmasi hasilnya melalui email. Untuk pengembalian penuh, kami mengembalikan seluruh dana yang diterima tanpa biaya administrasi. Jika ada pemotongan pajak, staf akan membantu menyelaraskan dokumen terkait. Kami menargetkan pengiriman dana ke rekening asal dalam lima hari kerja setelah persetujuan dan verifikasi rekening. Waktu pembukuan bank dapat berbeda. Tenggat hukum yang lebih singkat tetap berlaku.
+Cantumkan nomor invoice, jadwal, dan kendala dalam email ke inquiry@srwasia.com. Jangan sertakan kata sandi, PIN, kode OTP, atau salinan kartu identitas.
 
 Syarat ini tunduk pada hukum Indonesia. Kami mengutamakan penyelesaian melalui musyawarah. Anda tetap dapat menggunakan jalur penyelesaian sengketa serta hak lain yang tersedia menurut hukum.
 
