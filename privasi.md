@@ -17,7 +17,7 @@ PT SRW Asia (SRW&Co.) mengelola data pribadi Anda untuk layanan HC Consultation.
 |---|---|
 | Memesan, menjadwalkan ulang, membatalkan, dan menghubungi Anda | Nama, email, nomor telepon, perusahaan, jadwal, nomor dan status pemesanan |
 | Menerbitkan invoice dan memenuhi kewajiban perpajakan | Nama perusahaan, alamat penagihan, kode pos, NPWP atau NIK, pilihan Individu atau Perusahaan, nominal dan potongan pada invoice |
-| Memeriksa pembayaran dan mengurus pengembalian dana | Invoice, bukti transfer, tanggal dan status pembayaran, serta informasi transaksi yang diperlukan |
+| Memeriksa pembayaran dan menindaklanjuti perubahan jadwal | Invoice, bukti transfer, tanggal dan status pembayaran, serta informasi transaksi yang diperlukan |
 | Mempersiapkan dan menjalankan sesi | Topik bila Anda mengisinya, nama peserta, tautan pertemuan, suara, gambar bila kamera aktif, materi yang dibagikan dan catatan sesi |
 | Menjawab permintaan atau menyelesaikan sengketa | Korespondensi, bukti transaksi dan catatan penanganan yang relevan |
 
